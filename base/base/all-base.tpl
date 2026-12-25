@@ -95,6 +95,8 @@ dns:
   ipv6: true
 {% endif %}
   use-system-hosts: false
+    proxy-server-nameserver:
+      - system
   default-nameserver:
     - 223.5.5.5
     - 119.29.29.29
